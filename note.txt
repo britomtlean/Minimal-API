@@ -1,4 +1,5 @@
 JWT
+CRIPTOGRAFIA
 GET
 POST
 UPDATE
@@ -7,3 +8,12 @@ FILE
 TESTE UNITÁRIOS
 
 
+PACKEGES
+
+dotnet add package Microsoft.EntityFrameworkCore --version 7.0.14
+
+MIGRATIONS
+
+dotnet ef migrations add UsuarioMigration -- criar tabela usuario
+dotnet ef database update -- atualizar migrations na tabela
+dotnet ef migrations add SeedUsuario -- criar usuario

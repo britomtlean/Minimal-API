@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/home/mtlean/Documentos/Program/DOTNET/Minimal-API/minimal/minimal.csproj": {}
+    "/home/mtlean/Documentos/Projects/DOTNET/Minimal-API/minimal/minimal.csproj": {}
   },
   "projects": {
-    "/home/mtlean/Documentos/Program/DOTNET/Minimal-API/minimal/minimal.csproj": {
+    "/home/mtlean/Documentos/Projects/DOTNET/Minimal-API/minimal/minimal.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/mtlean/Documentos/Program/DOTNET/Minimal-API/minimal/minimal.csproj",
+        "projectUniqueName": "/home/mtlean/Documentos/Projects/DOTNET/Minimal-API/minimal/minimal.csproj",
         "projectName": "minimal",
-        "projectPath": "/home/mtlean/Documentos/Program/DOTNET/Minimal-API/minimal/minimal.csproj",
+        "projectPath": "/home/mtlean/Documentos/Projects/DOTNET/Minimal-API/minimal/minimal.csproj",
         "packagesPath": "/home/mtlean/.nuget/packages/",
-        "outputPath": "/home/mtlean/Documentos/Program/DOTNET/Minimal-API/minimal/obj/",
+        "outputPath": "/home/mtlean/Documentos/Projects/DOTNET/Minimal-API/minimal/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/mtlean/.nuget/NuGet/NuGet.Config"
@@ -43,6 +43,32 @@
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[7.0.14, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[7.0.14, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[7.0.14, )"
+            },
+            "Pomelo.EntityFrameworkCore.MySql": {
+              "target": "Package",
+              "version": "[7.0.0, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.5.0, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
